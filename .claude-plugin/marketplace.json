@@ -1,0 +1,15 @@
+{
+  "name": "tribunl",
+  "owner": {
+    "name": "Tribunl",
+    "url": "https://thetribunl.com"
+  },
+  "plugins": [
+    {
+      "name": "tribunl",
+      "source": "./",
+      "description": "Independent verdict before money or merge. Complete releases, reject holds.",
+      "version": "0.1.0"
+    }
+  ]
+}

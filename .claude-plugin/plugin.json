@@ -1,0 +1,21 @@
+{
+  "name": "tribunl",
+  "version": "0.1.0",
+  "description": "Independent verdict before money or merge. Complete releases, reject holds.",
+  "author": {
+    "name": "Tribunl",
+    "url": "https://thetribunl.com"
+  },
+  "homepage": "https://thetribunl.com/pay-on-complete/",
+  "repository": "https://github.com/tribunl/tribunl-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "pay-on-complete",
+    "verification",
+    "mcp",
+    "ai-agents",
+    "code-review"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
