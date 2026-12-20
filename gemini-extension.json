@@ -1,0 +1,10 @@
+{
+  "name": "tribunl",
+  "version": "0.1.0",
+  "description": "Independent verdict before money or merge. Complete releases, reject holds.",
+  "mcpServers": {
+    "tribunl": {
+      "httpUrl": "https://a2a.thetribunl.com/mcp"
+    }
+  }
+}

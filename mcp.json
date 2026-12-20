@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tribunl": {
+      "type": "http",
+      "url": "https://a2a.thetribunl.com/mcp"
+    }
+  }
+}
