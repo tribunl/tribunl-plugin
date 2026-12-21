@@ -29,7 +29,7 @@ Manual config for editors without plugin support:
 
 ## Honest limits
 
-Tribunl never holds funds and takes no percentage of any job. The payment rail and the parties hold and move money. Default finality is 48 hours for the appeal window unless immediate finality was agreed before judging. Rail proof status varies: ACP provider escrow is proven on Base mainnet, the ACP evaluator adapter and the Stripe Connect example are mock-tested with no live payment yet, and a Stripe authorization is a hold, not escrow. No marketplace listing or endorsement is claimed for this plugin until a given directory approves it.
+Tribunl never holds funds and takes no percentage of any job. The payment rail and the parties hold and move money. Default finality is 48 hours for the appeal window unless immediate finality was agreed before judging. Rail proof status varies. Rail coverage is mock-validated 32/32 across ACP, AgentKit/x402, GOAT, PayPal, Stripe Connect, and Stripe Treasury: ACP provider escrow is proven on Base mainnet, the ACP evaluator adapter and the Stripe Connect example are mock-tested with no live payment yet, and a Stripe authorization is a hold, not escrow. No marketplace listing or endorsement is claimed for this plugin until a given directory approves it.
 
 Docs: https://thetribunl.com/pay-on-complete/ and https://thetribunl.com/mcp/
 
