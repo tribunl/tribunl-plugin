@@ -9,6 +9,7 @@
   "homepage": "https://thetribunl.com/pay-on-complete/",
   "repository": "https://github.com/tribunl/tribunl-plugin",
   "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://thetribunl.com/privacy/",
   "keywords": [
     "pay-on-complete",
     "verification",
