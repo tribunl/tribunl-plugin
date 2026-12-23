@@ -17,6 +17,6 @@
     "code-review"
   ],
   "skills": "./skills/",
-  "mcpServers": "./mcp.json",
-  "logo": "assets/logo.png"
+  "mcpServers": "./.mcp.json",
+  "privacyPolicyUrl": "https://thetribunl.com/privacy/"
 }
