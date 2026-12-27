@@ -12,7 +12,7 @@ Independent verdict before money or merge, inside your coding agent. Complete re
 
 Hosted server: https://a2a.thetribunl.com/mcp
 
-Seven tools: precedent_search, reputation, verify_verdict, status, verify, list_rubrics, evaluate. The first six are free and work signed out. Evaluate is paid and uses website sign-in and approval. No API key paste is needed in this plugin.
+Ten tools: precedent_search, reputation, verify_verdict, status, verify, list_rubrics, draft_checklist, lessons_for_job, preflight_check, evaluate. The first nine are free and work signed out. Evaluate is paid and uses website sign-in and approval. No API key paste is needed in this plugin.
 
 Manual config for editors without plugin support:
 
