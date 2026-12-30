@@ -40,3 +40,6 @@ Tribunl never holds funds and takes no percentage of any job. The payment rail a
 Docs: https://thetribunl.com/pay-on-complete/ and https://thetribunl.com/mcp/
 
 License: Apache-2.0.
+
+If Tribunl is useful to your agents, a [star](https://github.com/tribunl/tribunl-plugin) helps other developers find it.
+
