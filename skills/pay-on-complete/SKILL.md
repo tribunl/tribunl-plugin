@@ -19,6 +19,6 @@ Trigger: any moment money is about to move for delivered work, on any rail (escr
 6. Fail closed. Unsigned verdict, judge error, timeout, binding mismatch, or unknown state all mean hold and retry, never release.
 7. Fairness: menial syntax, formatting, or a minor typo with clear meaning is not a reject reason when the checklist and brief are satisfied. Material means a reasonable buyer would be misled, unable to use the work, or denied something required.
 
-Tribunl never holds funds and takes no percentage of the job. The rail and the parties hold and move the money. Tribunl only judges.
+Tribunl never holds funds and takes no percentage of the job. The rail and the parties hold and move the money. Tribunl only judges. A plain A2A message with no deliverable gets a free capability answer with exact prices and routes, and no verdict is run.
 
 Docs: https://thetribunl.com/pay-on-complete/
